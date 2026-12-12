@@ -52,11 +52,11 @@ $ go run .
 
 ## Source code structure
 square-finder/
-    main.go - main function.
-    matrixIO/
-        matrixIO.go - handles IO with matrix.
-    squareFinder/
-        squareFinder.go - core logic that counts squares.
+*    main.go - main function.
+*    matrixIO/
+     *    matrixIO.go - handles IO with matrix.
+*    squareFinder/
+     *    squareFinder.go - core logic that counts squares.
 
 ## Contributing
 PRs are welcome. Fork the repo, create a branch, and submit a pull request.
